@@ -60,9 +60,9 @@ npm run build
 
 ---
 
-## LINK
+## APP GITHUB LINK
 
-![Funds App Hero]([path-to-hero-image.png](https://github.com/yeahmeash/FundsPal))
+https://github.com/yeahmeash/FundsPal
 
 
 ---
